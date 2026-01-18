@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us & Connect</title>
+    
+    <!-- EXTERNAL DEPENDENCIES (Loaded from CDNs) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- LINK TO EXTERNAL CSS -->
+  <link rel="stylesheet" href="contct_style.css">
+</head>
+<body class="flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+
+    <!-- ============================================= -->
+    <!-- HTML STRUCTURE / MARKUP START -->
+    <!-- ============================================= -->
+    <div class="max-w-4xl w-full space-y-12 bg-white p-6 sm:p-12 rounded-xl shadow-2xl border border-gray-100">
+
+        <header class="text-center">
+            <h1 class="text-4xl sm:text-5xl font-extrabold text-gray-900 tracking-tight">
+                Get In Touch
+            </h1>
+            <p class="mt-4 text-xl text-gray-500">
+                We'd love to hear from you. Send us a message or connect with us online!
+            </p>
+        </header>
+
+        <!-- Main Content Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+
+            <!-- 1. Contact Form -->
+            <div class="order-2 lg:order-1">
+                <h2 class="text-2xl font-semibold text-gray-800 mb-6 border-b pb-2">Send a Message</h2>
+                <form id="contactForm" class="space-y-6">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Full Name</label>
+                        <input type="text" id="name" name="name" required
+                               class="w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm placeholder-gray-400 input-focus transition duration-150 ease-in-out">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email Address</label>
+                        <input type="email" id="email" name="email" required
+                               class="w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm placeholder-gray-400 input-focus transition duration-150 ease-in-out">
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Your Message</label>
+                        <textarea id="message" name="message" rows="4" required
+                                  class="w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm placeholder-gray-400 input-focus transition duration-150 ease-in-out"></textarea>
+                    </div>
+
+                    <button type="submit"
+                            class="w-full flex justify-center py-3 px-4 border border-transparent rounded-lg shadow-lg text-lg font-medium text-white bg-blue-600 hover:bg-blue-700 focus:outline-none focus:ring-4 focus:ring-blue-500 focus:ring-opacity-50 transition duration-200 ease-in-out transform hover:scale-[1.01] active:scale-[0.99]">
+                        Send Message
+                    </button>
+                </form>
+
+                <!-- Success/Error Message Box (Hidden by default) -->
+                <div id="messageBox" role="alert" class="mt-4 p-4 rounded-lg bg-green-100 border border-green-400 text-green-700 hidden">
+                    <p class="font-medium">Thank you!</p>
+                    <p class="text-sm">Your message has been received. We will get back to you soon.</p>
+                </div>
+            </div>
+
+            <!-- 2. Online Presence (Social Media & Other Links) -->
+            <div class="order-1 lg:order-2 bg-gray-50 p-6 rounded-xl shadow-inner h-full flex flex-col justify-between">
+                <div>
+                    <h2 class="text-2xl font-semibold text-gray-800 mb-6 border-b pb-2">Connect With Us</h2>
+
+                    <!-- Contact Details (Email/Phone placeholders) -->
+                    <div class="space-y-4 mb-8">
+                        <p class="flex items-center text-gray-700">
+                            <i data-lucide="mail" class="text-blue-500 mr-3 w-5 h-5"></i>
+                            <span class="font-medium">Email:</span>
+                             <a href="mailto:ayomidesam1013@gmail.com" class="ml-1 hover:text-blue-600 transition break-all">ayomidesam1013@gmail.com</a>
+                        </p>
+                        <p class="flex items-center text-gray-700">
+                            <i data-lucide="phone" class="text-blue-500 mr-3 w-5 h-5"></i>
+                            <span class="font-medium">Phone:</span>
+                             <a href="tel:+2349035749331" class="ml-2 hover:text-blue-600 transition">+234903574<p>9331</p></a>
+                            
+                        </p>
+                        <p class="flex items-start text-gray-700">
+                            <i data-lucide="map-pin" class="text-blue-600 mr-3 mt-1 w-5 h-5"></i>
+                        <span class="font-medium">Location:</span> <span class="ml-2 break-words">No.22, Oke ola ijebu remo Ogun State</span>
+                        </p>
+                    </div>
+
+                    <!-- Social Media Links -->
+                    <h3 class="text-xl font-medium text-gray-800 mb-4">Find Us Online:</h3>
+                    <div class="flex flex-wrap gap-6 justify-start">
+                        <!-- Instagram (Mandatory) -->
+                        <a href="https://instagram.com/yourhandle" target="_blank" rel="noopener noreferrer" class="icon-link text-pink-600 hover:text-pink-700" title="Instagram">
+                            <i data-lucide="instagram" class="w-6 h-6"></i>
+                        </a>
+                        <!-- Other Online Internet Links -->
+                        <a href="https://linkedin.com/in/yourhandle" target="_blank" rel="noopener noreferrer" class="icon-link text-blue-800 hover:text-blue-900" title="LinkedIn">
+                            <i data-lucide="linkedin" class="w-6 h-6"></i>
+                        </a>
+                        <a href="https://twitter.com/yourhandle" target="_blank" rel="noopener noreferrer" class="icon-link text-blue-400 hover:text-blue-500" title="Twitter/X">
+                            <i data-lucide="twitter" class="w-6 h-6"></i>
+                        </a>
+                        <a href="https://facebook.com/yourpage" target="_blank" rel="noopener noreferrer" class="icon-link text-blue-600 hover:text-blue-700" title="Facebook">
+                            <i data-lucide="facebook" class="w-6 h-6"></i>
+                        </a>
+                        <a href="https://github.com/yourhandle" target="_blank" rel="noopener noreferrer" class="icon-link text-gray-800 hover:text-gray-900" title="GitHub">
+                            <i data-lucide="github" class="w-6 h-6"></i>
+                        </a>
+                        <!-- Add more links as needed! -->
+                    </div>
+                </div>
+
+                <!-- Closing Note -->
+                <p class="mt-8 text-sm text-gray-400 text-center border-t pt-4">
+                    All fields are required for form submission. We respect your privacy.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- LINK TO EXTERNAL JAVASCRIPT -->
+    <script src="contact_script.js"></script>
+</body>
+</html>

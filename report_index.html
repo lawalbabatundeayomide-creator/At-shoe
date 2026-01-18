@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Suspicious Activity | Ay Shoe Collection</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="report_style.css">
+</head>
+
+<body class="min-h-screen flex flex-col">
+
+    <!-- Header and Navigation -->
+    <header class="bg-white shadow-md">
+        <div class="max-w-7xl mx-auto py-4 px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+            <div class="brand-logo">Ay <span>Security</span></div>
+            <nav class="space-x-4">
+                <a href="home_index.html" class="text-gray-600 hover:text-indigo-600 font-medium transition duration-150">Home</a>
+                <a href="#" class="text-red-600 font-semibold transition duration-150">Report Activity</a>
+                <a href="#" class="text-white bg-indigo-600 hover:bg-indigo-700 py-2 px-4 rounded-full font-semibold transition duration-150">Account</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-red-700 py-16">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl sm:text-5xl font-extrabold text-white mb-3">
+                Security Alert: Report Suspicious Activity
+            </h1>
+            <p class="text-xl font-light text-red-200">
+                Protecting your account and data is our highest priority. Use this form immediately if you notice anything unusual.
+            </p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="flex-grow py-12 sm:py-20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Security Warning -->
+            <div class="security-alert mb-10">
+                <p class="text-xl font-bold text-red-800 mb-3 flex items-center">
+                    <svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                              d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667
+                               1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464
+                               0L3.34 16c-.77 1.333.192 3 1.732 3z"></path>
+                    </svg>
+                    If you suspect fraudulent credit card activity, contact your bank immediately.
+                </p>
+                <p class="text-gray-700">
+                    If this activity is related to your Ay Shoe Collection account, please fill out the form below.
+                    For urgent account lock requests, call <span class="font-semibold text-red-800">(800) 555-0199</span>.
+                </p>
+            </div>
+
+            <!-- Report Form -->
+            <div class="form-section">
+                <h2 class="security-header text-red-600">Secure Report Form</h2>
+                <p class="text-gray-600 mb-6">Provide as much detail as possible. All submissions are confidential.</p>
+
+                <form id="securityReportForm">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-4">
+                        <div>
+                            <label for="reporterName" class="block text-sm font-medium text-gray-700">Your Full Name</label>
+                            <input type="text" id="reporterName" required
+                                   class="mt-1 w-full border border-gray-300 rounded-md p-3">
+                        </div>
+
+                        <div>
+                            <label for="reporterEmail" class="block text-sm font-medium text-gray-700">Your Email Address</label>
+                            <input type="email" id="reporterEmail" required
+                                   class="mt-1 w-full border border-gray-300 rounded-md p-3">
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="activityType" class="block text-sm font-medium text-gray-700">Type of Suspicious Activity</label>
+                        <select id="activityType" required
+                                class="mt-1 w-full border border-gray-300 rounded-md p-3">
+                            <option value="">-- Select an option --</option>
+                            <option value="unauthorized_charge">Unauthorized Charge</option>
+                            <option value="unrecognized_login">Unrecognized Login</option>
+                            <option value="phishing_email">Phishing Email</option>
+                            <option value="suspicious_order">Suspicious Order</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-6">
+                        <label for="details" class="block text-sm font-medium text-gray-700">Details of Incident</label>
+                        <textarea id="details" rows="5" required
+                                  class="mt-1 w-full border border-gray-300 rounded-md p-3"></textarea>
+                    </div>
+
+                    <div class="text-center">
+                        <button type="submit" class="btn-submit py-3 px-8 text-lg font-medium rounded-full text-white">
+                            Submit Security Report
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Best Practices -->
+            <div class="mt-12">
+                <h2 class="section-header text-indigo-700">Security Best Practices</h2>
+
+                <ul class="space-y-3 text-gray-700">
+                    <li class="flex items-start">
+                        <span class="mr-3 text-2xl text-indigo-600 font-bold">&#10003;</span>
+                        Use strong, unique passwords.
+                    </li>
+                    <li class="flex items-start">
+                        <span class="mr-3 text-2xl text-indigo-600 font-bold">&#10003;</span>
+                        Don’t click suspicious links or emails.
+                    </li>
+                    <li class="flex items-start">
+                        <span class="mr-3 text-2xl text-indigo-600 font-bold">&#10003;</span>
+                        Review your account regularly.
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-auto bg-gray-800 text-white py-6">
+        <div class="max-w-7xl mx-auto text-center text-sm">
+            &copy; 2025 Ay Shoe Collection. | <a href="#" class="text-red-400 hover:text-red-300">Privacy Policy</a>
+        </div>
+    </footer>
+
+    <!-- External JS -->
+    <script src="report_script.js"></script>
+
+</body>
+</html>

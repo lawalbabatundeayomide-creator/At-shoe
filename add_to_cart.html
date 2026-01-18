@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Cart - Temu Style</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="cart-style.css">
+</head>
+<body>
+
+  <div class="header">
+    <h1>My Cart (<span id="headerCount">3</span>)</h1>
+  </div>
+
+  <div class="cart-container">
+
+    <div class="select-all">
+      <input type="checkbox" id="selectAll" class="item-checkbox">
+      <label for="selectAll">Select All</label>
+      <span class="delete-selected" id="deleteSelected">Delete Selected</span>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <!-- Items loaded by JavaScript -->
+    </div>
+
+    <div class="cart-summary">
+      <div class="coupon-section">
+        <input type="text" placeholder="Enter coupon code" id="couponInput">
+        <button id="applyCoupon">Apply</button>
+      </div>
+
+      <div class="summary-row">
+        <span>Subtotal (<span id="itemCount">0</span> items)</span>
+        <span id="subtotal">$0.00</span>
+      </div>
+      <div class="summary-row">
+        <span>Shipping</span>
+        <span>Free</span>
+      </div>
+      <div class="summary-row total-row">
+        <span>Total</span>
+        <span class="total" id="total">$0.00</span>
+      </div>
+
+      <button class="checkout-btn">Checkout (<span id="checkoutTotal">$0.00</span>)</button>
+    </div>
+  </div>
+
+  <script src="cart-script.js"></script>
+</body>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Influencer Program | Ay Shoe Collection</title>
+
+    <!-- Link External CSS -->
+    <link rel="stylesheet" href="careers_style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700;900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <!-- Header and Navigation -->
+    <header>
+        <div class="container nav-content">
+              <div class="logo-container" id="shoeLogo">
+            <div class="logo-mark">
+                <div class="toes">
+                    <span class="toe"></span>
+                    <span class="toe"></span>
+                    <span class="toe"></span>
+                    <span class="toe"></span>
+                </div>
+                <div class="letter-s">👣</div>
+            </div>
+            
+            <div class="logo-text">
+                <span class="text-shoe">AY'Shoe</span><span class="text-layers">Collection</span>
+            </div>
+        </div>
+
+            <nav>
+                <a href="#home_index.html">Collections</a>
+                <a href="partner.html">Partner Program</a>
+                <a href="#" class="btn-primary">Apply Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Influence the <span id="dynamic-text">World</span>. Wear the Style.</h1>
+            <p>Join the Ay Shoe Collection Influencer Program and earn commission by showcasing our premium footwear to your audience.</p>
+            <a href="#application" class="btn-primary hero-btn">
+                Apply to the Squad
+            </a>
+        </div>
+    </section>
+
+    <!-- Key Benefits Section -->
+    <section class="benefits">
+        <div class="container">
+            <h2>The Perks of Partnering</h2>
+            <div class="benefit-grid">
+                
+                <!-- Benefit 1 -->
+                <div class="benefit-card">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                              d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m0 
+                              0l-1.5 1.5M7 15l1.5 1.5m-3 0V9m9 6c0 
+                              1.657 1.343 3 3 3s3-1.343 3-3V7.5">
+                        </path>
+                    </svg>
+                    <h3>High Commission Rates</h3>
+                    <p>Earn up to 15% commission on every sale made through your unique link.</p>
+                </div>
+
+                <!-- Benefit 2 -->
+                <div class="benefit-card">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                              d="M12 8v4l3 3m6-4a9 9 0 11-18 0
+                               9 9 0 0118 0z">
+                        </path>
+                    </svg>
+                    <h3>Complimentary Footwear</h3>
+                    <p>Receive free products from new collections to review and style.</p>
+                </div>
+
+                <!-- Benefit 3 -->
+                <div class="benefit-card">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                              d="M11.049 2.152A1.498 1.498 0 
+                              0112 2.001a1.498 1.498 0 01.951.151l2.5 1.458 
+                              2.5 1.458a1.5 1.5 0 
+                              01.95 1.306v2.916">
+                        </path>
+                    </svg>
+                    <h3>Brand Visibility</h3>
+                    <p>Get featured across Ay Shoe social media and email channels.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Form -->
+    <section id="application" class="application-form">
+        <div class="container">
+            <div class="form-card">
+                <h2>Ready to Join?</h2>
+                <p class="subtitle">Fill out this quick application.</p>
+                
+                <form id="influencerForm">
+                    
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" id="fullName" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Primary Social Media Platform</label>
+                        <select id="platform" required>
+                            <option value="">-- Select Platform --</option>
+                            <option value="instagram">Instagram</option>
+                            <option value="tiktok">TikTok</option>
+                            <option value="youtube">YouTube</option>
+                            <option value="blog">Blog/Website</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Social Media Handle / URL</label>
+                        <input type="url" id="handle" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Audience Size</label>
+                        <input type="text" id="followers" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Why are you a great fit?</label>
+                        <textarea id="bio" rows="4" maxlength="500" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn-submit" id="submitButton">
+                        Submit Application
+                    </button>
+                    
+                    <div id="successMessage" class="message-box" style="display:none;">
+                        <p>Application Sent! 🚀</p>
+                        <p>We will review your submission and respond shortly.</p>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            &copy; 2025 Ay Shoe Collection. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="careers_script.js"></script>
+
+</body>
+</html>

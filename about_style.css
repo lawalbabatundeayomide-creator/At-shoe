@@ -1,0 +1,148 @@
+:root {
+    --color-primary: #d97b56; /* Terra-cotta Orange */
+    --color-secondary: #e8a88a; /* Soft Peach */
+    --color-text-bold: var(--color-primary);
+    --color-text-light: var(--color-secondary);
+    --bg-color: #fdfdfd;
+}
+body {
+    font-family: 'Quicksand', 'Arial', sans-serif; /* Using the font linked in HTML */
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-background);
+    color: #333;
+    min-height: 100vh; /* Ensures body is full height for footer placement */
+    position: relative;
+    padding-bottom: 60px; /* Space for the fixed footer */
+}
+
+header {
+    background:linear-gradient(90deg, #ffffff, #f2f4ff, #ffffff);;
+    color: linear-gradient(90deg, #ffffff, #f2f4ff, #ffffff);
+    padding: 10px 20px;
+    display: flex; /* Use flexbox to easily center the logo */
+    justify-content: left; /* Center the logo horizontally */
+}
+
+/* --- Logo: Container --- */
+.logo-container {
+    display: flex;
+    align-items: baseline;
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.2s ease;
+    padding: 4px 8px; /* Added padding to make the clickable area bigger */
+    border-radius: 6px;
+    transition: all 0.3s;
+    background-color: rgba(0, 0, 0, 0.1); /* Slight background for visibility */
+}
+
+.logo-container:hover {
+    transform: scale(1.05); /* Increased hover scale slightly */
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+/* --- Logo: The Icon (Foot 'S') --- */
+.logo-mark {
+    position: relative;
+    margin-right: 2px;
+}
+
+.letter-s {
+    font-size: 40px;
+    font-weight: 500;
+    line-height: 2;
+    background: linear-gradient(180deg, var(--color-primary) 30%, var(--color-secondary) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transform: scaleY(0.95);
+}
+
+/* Toes */
+.toes {
+    position: absolute;
+    top: 2px;
+    left: 8px;
+    display: flex;
+    gap: 4px;
+    transform: rotate(-15deg);
+}
+
+.toe {
+    background-color: var(--color-primary);
+    border-radius: 50%;
+    opacity: 0.9;
+    transition: transform 0.3s ease;
+}
+
+/* Sizing individual toes */
+.toe:nth-child(1) { width: 4px; height: 4px; margin-top: 8px;}
+.toe:nth-child(2) { width: 5px; height: 5px; margin-top: 4px;}
+.toe:nth-child(3) { width: 7px; height: 7px; margin-top: 1px;}
+.toe:nth-child(4) { width: 6px; height: 6px; margin-top: 3px;}
+
+/* --- Logo: The Text --- */
+.logo-text {
+    font-size: 30px; /* Adjusted slightly */
+    line-height: 2;
+}
+
+.text-shoe { 
+    font-weight: 700; /* Used bold weight from Quicksand */
+    color:#d97b56;
+}
+
+.text-layers {
+    font-weight: 300;
+    color:var(--color-text-light);
+    letter-spacing: -1px;
+}
+
+/* Animation Class */
+.wiggle {
+    animation: wiggleAnimation 0.5s ease-in-out;
+}
+
+@keyframes wiggleAnimation {
+    0% { transform: translateY(0) rotate(-15deg); }
+    25% { transform: translateY(-5px) rotate(-15deg); }
+    50% { transform: translateY(0) rotate(-15deg); }
+    75% { transform: translateY(-2px) rotate(-15deg); }
+    100% { transform: translateY(0) rotate(-15deg); }
+}
+
+/* --- Main Content & Footer --- */
+main {
+    padding: 20px;
+    /* Added padding-bottom to account for the fixed footer on smaller content */
+    padding-bottom: 70px;
+}
+
+.about {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    padding: 30px;
+}
+
+h2 {
+    color: #333;
+    border-bottom: 2px solid var(--color-primary);
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+footer {
+    text-align: center;
+    padding: 15px 0;
+    background: #333;
+    color: #fff;
+    /* Changed from absolute to fixed for a reliable bottom footer */
+    position: fixed; 
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+}

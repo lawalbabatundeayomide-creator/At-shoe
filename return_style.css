@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700;900&display=swap');
+
+:root {
+    --color-primary: #d97b56; /* Terra-cotta Orange */
+    --color-secondary: #e8a88a; /* Soft Peach */
+    --color-text-bold: var(--color-primary);
+    --color-text-light: var(--color-secondary);
+    --bg-color: #fdfdfd;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f0f4f8;
+    color: var(--color-text-dark);
+    line-height: 1.6;
+}
+
+/* --- Logo Styling --- */
+.logo-container {
+    display: flex;
+    align-items: baseline;
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.2s ease;
+    padding: 4px; 
+    border-radius: 6px;
+    transition: all 0.3s;
+}
+
+.logo-container:hover {
+    transform: scale(1.02);
+}
+
+.logo-mark {
+    position: relative;
+    margin-right: 2px;
+}
+
+.letter-s {
+    font-size: 40px;
+    font-weight: 500;
+    line-height: 2;
+    /* Using logo-specific colors for the gradient */
+    background: linear-gradient(180deg, var(--color-primary) 30%, var(--color-secondary) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transform: scaleY(0.95);
+}
+
+.toes {
+    position: absolute;
+    top: 2px;
+    left: 8px;
+    display: flex;
+    gap: 4px;
+    transform: rotate(-15deg);
+}
+
+.toe {
+    background-color: var(--color-primary);
+    border-radius: 50%;
+    opacity: 0.9;
+    transition: transform 0.3s ease;
+}
+
+/* Sizing individual toes */
+.toe:nth-child(1) { width: 4px; height: 4px; margin-top: 8px;}
+.toe:nth-child(2) { width: 5px; height: 5px; margin-top: 4px;}
+.toe:nth-child(3) { width: 7px; height: 7px; margin-top: 1px;}
+.toe:nth-child(4) { width: 6px; height: 6px; margin-top: 3px;}
+
+.logo-text {
+    font-size: 35px;
+    line-height: 2;
+}
+
+.text-shoe { 
+    font-weight: 500;
+    color: var(--color-text-bold);
+}
+
+.text-layers {
+    font-weight: 300;
+    color: var(--color-text-light);
+    letter-spacing: -1px;
+}
+
+/* Animation Class */
+.wiggle {
+    animation: wiggleAnimation 0.5s ease-in-out;
+}
+
+@keyframes wiggleAnimation {
+    0% { transform: translateY(0) rotate(-15deg); }
+    25% { transform: translateY(-5px) rotate(-15deg); }
+    50% { transform: translateY(0) rotate(-15deg); }
+    75% { transform: translateY(-2px) rotate(-15deg); }
+    100% { transform: translateY(0) rotate(-15deg); }
+}
+
+
+/* --- Policy Page Styling --- */
+.policy-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 1.5rem;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Section titles */
+.policy-section h2 {
+    font-size: 2.5rem;
+    font-weight: 900;
+    margin-bottom: 1rem;
+    color: var(--color-primary);
+    padding-bottom: 0.5rem;
+    border-bottom: 3px solid var(--color-accent);
+}
+
+.policy-section h3 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+/* Checkmark list */
+.policy-list li {
+    padding-left: 1.75rem;
+    position: relative;
+    margin-bottom: 0.75rem;
+}
+
+.policy-list li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    font-weight: 700;
+    color: var(--color-accent);
+    font-size: 1.25rem;
+}
+
+/* Highlight Box */
+.highlight-box {
+    border: 2px dashed var(--color-primary);
+    background-color: #eef2ff;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    margin-bottom: 3rem; /* Added margin for separation */
+}

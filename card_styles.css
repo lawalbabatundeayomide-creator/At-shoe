@@ -1,0 +1,105 @@
+/* --- Global Footer Styling --- */
+.site-footer {
+    background-color: #f7f7f7; /* Light background for contrast */
+    border-top: 1px solid #ddd;
+    padding: 25px 5%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #555;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around; /* Distribute space between sections */
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+.section-title {
+    font-size: 1.1em;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #007bff; /* Highlight the section title */
+    display: inline-block;
+    padding-bottom: 3px;
+}
+
+/* --- Card Logos Section Styling --- */
+.payment-methods {
+    /* Styles for the whole payment block */
+}
+
+.card-logos-container {
+    display: flex; /* **CRITICAL: Keeps all logos in a straight line** */
+    gap: 12px; /* Space between logos */
+    align-items: center;
+}
+
+.card-logo {
+    height: 30px; /* Uniform height for all logos */
+    width: auto;
+    opacity: 0.8;
+    transition: opacity 0.2s, transform 0.2s;
+    cursor: pointer;
+}
+
+.card-logo:hover {
+    opacity: 1;
+    transform: scale(1.05); /* Slight lift on hover */
+}
+
+/* --- Security Badges Section Styling --- */
+.badges-container {
+    display: flex;
+    gap: 20px;
+}
+
+.security-badge {
+    display: flex;
+    align-items: center;
+    background-color: #e0f7fa; /* Light blue/green background */
+    border: 1px solid #00bcd4;
+    border-radius: 5px;
+    padding: 5px 10px;
+    font-size: 0.9em;
+    color: #007bff;
+    transition: background-color 0.3s;
+}
+
+.security-badge:hover {
+    background-color: #c5e7ed;
+}
+
+.security-icon {
+    font-size: 1.2em;
+    margin-right: 5px;
+}
+
+/* --- JavaScript Enhancement Styling --- */
+.card-indicator {
+    text-align: center;
+    font-size: 0.85em;
+    color: #888;
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px dashed #ccc;
+    height: 1.2em; /* Ensure consistent height */
+    transition: opacity 0.3s, color 0.3s;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .payment-methods, .security-badges-section {
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .card-logos-container, .badges-container {
+        justify-content: center;
+    }
+}

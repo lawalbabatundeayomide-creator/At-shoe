@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700;900&display=swap');
+
+:root {
+    /* Main Page Colors (Used by Tailwind classes and custom CSS) */
+    --color-primary: #4f46e5; /* Indigo */
+    --color-accent: #10b981;  /* Emerald */
+    --color-text-dark: #1f2937;
+
+    /* Logo Specific Colors (Overrides for the Logo text and mark) */
+    --color-logo-mark: #d97b56; /* Primary blue for logo parts */
+    --color-logo-secondary:#e8a88a; /* Secondary blue/cyan for gradient */
+    --color-text-bold: #333; 
+    --color-text-light: #666;
+    --color-primary: #d97b56; /* Terra-cotta Orange */
+    --color-secondary: #e8a88a; /* Soft Peach */
+    --color-text-bold: var(--color-primary);
+    --color-text-light: var(--color-secondary);
+    --bg-color: #fdfdfd;
+
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f7f9fb;
+    color: var(--color-text-dark);
+}
+
+/* --- Main Content Styling --- */
+.shipping-card {
+    background-color: white;
+    border-radius: 1.5rem;
+    padding: 2rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.section-header {
+    font-size: 2.25rem;
+    font-weight: 800;
+    color: var(--color-primary);
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid var(--color-accent);
+    padding-bottom: 0.5rem;
+}
+
+.delivery-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+.delivery-table th,
+.delivery-table td {
+    padding: 1rem;
+    border-bottom: 1px solid #e5e7eb;
+    text-align: left;
+}
+
+.delivery-table th {
+    background: #f3f4f6;
+    font-weight: 700;
+}
+
+.highlight-text {
+    color: var(--color-accent);
+    font-weight: 600;
+}
+
+/* Custom Modal */
+#customModal {
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* --- Logo Styling --- */
+.logo-container {
+    display: flex;
+    align-items: baseline;
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.2s ease;
+    padding: 4px; 
+    border-radius: 6px;
+    transition: all 0.3s;
+}
+
+.logo-container:hover {
+    transform: scale(1.02);
+}
+
+/* Logo Icon */
+.logo-mark {
+    position: relative;
+    margin-right: 2px;
+}
+
+.letter-s {
+    font-size: 40px;
+    font-weight: 500;
+    line-height: 2;
+    background: linear-gradient(180deg, var(--color-logo-mark) 30%, var(--color-logo-secondary) 100%); 
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transform: scaleY(0.95);
+}
+
+/* Toes */
+.toes {
+    position: absolute;
+    top: 2px;
+    left: 8px;
+    display: flex;
+    gap: 4px;
+    transform: rotate(-15deg);
+}
+
+.toe {
+    background-color: var(--color-logo-mark); 
+    border-radius: 50%;
+    opacity: 0.9;
+    transition: transform 0.3s ease;
+}
+
+/* Sizing individual toes */
+.toe:nth-child(1) { width: 4px; height: 4px; margin-top: 8px;}
+.toe:nth-child(2) { width: 5px; height: 5px; margin-top: 4px;}
+.toe:nth-child(3) { width: 7px; height: 7px; margin-top: 1px;}
+.toe:nth-child(4) { width: 6px; height: 6px; margin-top: 3px;}
+
+/* Logo Text */
+.logo-text {
+    font-size: 35px; 
+    line-height: 2;
+    /* Base color reset (needed for JS to correctly override and reset) */
+    color: var(--color-text-bold); 
+}
+
+.text-shoe { 
+    font-weight: 500;
+    color: var(--color-text-bold);
+}
+
+.text-layers {
+    font-weight: 300;
+    color: var(--color-text-light);
+    letter-spacing: -1px;
+}
+
+/* Animation Class */
+.wiggle {
+    animation: wiggleAnimation 0.5s ease-in-out;
+}
+
+@keyframes wiggleAnimation {
+    0% { transform: translateY(0) rotate(-15deg); }
+    25% { transform: translateY(-5px) rotate(-15deg); }
+    50% { transform: translateY(0) rotate(-15deg); }
+    75% { transform: translateY(-2px) rotate(-15deg); }
+    100% { transform: translateY(0) rotate(-15deg); }
+}

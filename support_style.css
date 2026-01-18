@@ -1,0 +1,273 @@
+/* support_style.css */
+:root {
+    --color-primary: #d97b56; /* Terra-cotta Orange */
+    --color-secondary: #e8a88a; /* Soft Peach */
+    --color-text-bold: var(--color-primary);
+    --color-text-light: var(--color-secondary);
+    --bg-color: #fdfdfd;
+}
+
+/* Global Styles */
+body {
+    font-family: 'Inter', sans-serif;
+    color:#d97b56;; /* Dark Gray */
+}
+.background{
+    background-color: #d97b56;
+    height: 320px;
+}
+
+/* Custom Typography for Scannability */
+h1, h2, h3, .text-shoe, .text-layers {
+    font-family: 'Inter', sans-serif;
+}
+
+/* --- Logo Styling --- */
+
+.logo-container {
+    display: flex;
+    align-items: baseline;
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.2s ease;
+    padding: 4px; 
+    border-radius: 6px;
+    transition: all 0.3s;
+}
+
+.logo-container:hover {
+    transform: scale(1.02);
+}
+
+/* --- Logo: The Icon (Foot 'S') --- */
+.logo-mark {
+    position: relative;
+    margin-right: 2px;
+}
+
+.letter-s {
+    font-size: 40px;
+    font-weight: 500;
+    line-height: 2;
+    background: linear-gradient(180deg, var(--color-primary) 30%, var(--color-secondary) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transform: scaleY(0.95);
+}
+
+/* Toes */
+.toes {
+ position: absolute;
+ top: 2px;
+left: 8px;
+ display: flex;
+ gap: 4px;
+ transform: rotate(-15deg);
+
+}
+
+.toe {
+    background-color: var(--color-primary);
+    border-radius: 50%;
+    opacity: 0.9;
+    transition: transform 0.3s ease;
+}
+
+/* Sizing individual toes */
+.toe:nth-child(1) { width: 4px; height: 4px; margin-top: 8px;}
+.toe:nth-child(2) { width: 5px; height: 5px; margin-top: 4px;}
+.toe:nth-child(3) { width: 7px; height: 7px; margin-top: 1px;}
+.toe:nth-child(4) { width: 6px; height: 6px; margin-top: 3px;}
+/* --- Logo: The Text --- */
+.logo-text {
+    font-size: 35px; /* Reduced font size to better fit in header */
+    line-height: 2;
+}
+
+/* CORRECTED: Renamed from .text-hoe to .text-shoe */
+.text-shoe { 
+    font-weight: 500;
+    color: var(--color-text-bold);
+}
+
+.text-layers {
+    font-weight: 300;
+    color: var(--color-text-light);
+    letter-spacing: -1px;
+}
+
+/* Animation Class */
+.wiggle {
+    animation: wiggleAnimation 0.5s ease-in-out;
+}
+
+@keyframes wiggleAnimation {
+    0% { transform: translateY(0) rotate(-15deg); }
+    25% { transform: translateY(-5px) rotate(-15deg); }
+    50% { transform: translateY(0) rotate(-15deg); }
+    75% { transform: translateY(-2px) rotate(-15deg); }
+    100% { transform: translateY(0) rotate(-15deg); }
+}
+
+/* --- FAQ Section Styling --- */
+
+.faq-title {
+    font-size: 1.5rem; /* text-2xl */
+    font-weight: 700; /* font-bold */
+    margin-top: 2.5rem; /* mt-10 */
+    margin-bottom: 1rem; /* mb-4 */
+    padding-left: 0.5rem; /* pl-2 */
+    border-left: 4px solid #d97b56; /* Indigo-600 */
+    color: #1f2937;
+}
+
+.faq-item {
+    border: 1px solid #e5e7eb; /* Gray-200 */
+    border-radius: 0.5rem; /* rounded-lg */
+    margin-bottom: 0.5rem; /* mb-2 */
+    overflow: hidden;
+    transition: box-shadow 0.3s ease;
+}
+
+.faq-item:hover {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+}
+
+.faq-question {
+    width: 100%;
+    padding: 1rem 1.5rem;
+    text-align: left;
+    background-color: #ffffff;
+    font-weight: 600; /* font-semibold */
+    color:#130e0c;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.faq-question:hover {
+    background-color: #f9fafb; /* Gray-50 */
+}
+
+.faq-question.active {
+    background-color: #f3f4f6; /* Gray-100 */
+    color:#0f0e0e;/* Indigo-600 */
+}
+
+.faq-answer {
+    padding: 0 1.5rem;
+    max-height: 0; /* Important for the smooth slide effect */
+    overflow: hidden;
+    transition: max-height 0.4s ease-out, padding 0.4s ease-out;
+    background-color: #f9fafb; /* Gray-50 */
+}
+
+.faq-answer.active {
+    max-height: 200px; /* Adjust this value based on the expected max content size */
+    padding: 1rem 1.5rem 1.5rem 1.5rem;
+}
+
+.faq-answer p {
+    color:#d97b56;/* Gray-600 */
+    line-height: 1.6;
+}
+
+/* SVG Icon (Arrow) Styling */
+.arrow-icon {
+    transition: transform 0.3s ease;
+    min-width: 20px; /* Prevent shrinking */
+    min-height: 20px;
+    color: #9ca3af; /* Gray-400 */
+}
+
+.faq-question.active .arrow-icon {
+    transform: rotate(180deg);
+    color:#d97b56;/* Indigo-600 */
+}
+
+
+/* --- Contact Box Styling --- */
+
+.contact-box {
+    text-align: center;
+    padding: 2rem;
+    border-radius: 0.75rem; /* rounded-xl */
+    background-color: #ffffff;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+}
+
+.contact-box h3 {
+    margin-bottom: 0.5rem;
+    color: #d97b56;/* Indigo-600 */
+}
+
+/* Custom Button Styles */
+.btn-indigo {
+    display: inline-block;
+    padding: 0.5rem 1.25rem;
+    border-radius: 9999px; /* rounded-full */
+    font-weight: 600;
+    background-color: #d97b56; /* Indigo-600 */
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+.btn-indigo:hover {
+    background-color:#d97b56; /* Indigo-700 */
+}
+
+.btn-green {
+    display: inline-block;
+    padding: 0.5rem 1.25rem;
+    border-radius: 9999px;
+    font-weight: 600;
+    background-color:#d97b56; /* Emerald-500 */
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+.btn-green:hover {
+    background-color: #d97b56;/* Emerald-600 */
+}
+.footer_face {
+    /* Layout */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 1rem 1rem;
+    flex-wrap: wrap;
+
+    /* Styling */
+    background: #d97b56;/* Dark slate background */
+    backdrop-filter: blur(8px); /* Blur effect for modern look */
+    color: #f3f4f6;
+    border-top:  #f3f4f6;;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+    
+    /* Stick to bottom if page is short */
+    margin-top: auto;
+}
+
+.footer_face a {
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* Responsive adjustment */
+@media (max-width: 480px) {
+    .footer_face {
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+    }
+}

@@ -1,0 +1,279 @@
+:root {
+      --color-primary: #d97b56; /* Terra-cotta Orange */
+    --color-secondary: #e8a88a; /* Soft Peach */
+    --color-text-bold: var(--color-primary);
+    --color-text-light: var(--color-secondary);
+    --bg-color: #fdfdfd;
+}
+
+/* ... existing CSS below this line ... */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+.body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f7f7f7;
+    color: #d97b56;
+}
+
+.text-ay-accent {
+    color:  #e8a88a;
+}
+
+.bg-ay-accent {
+    background-color: #e8a88a;
+}
+
+/* Benefit Cards */
+.benefit-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    transition: 0.3s ease;
+}
+
+.benefit-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+}
+
+.card-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.card-text {
+    color: #4a5568;
+}
+
+/* Steps */
+.step {
+    text-align: center;
+}
+
+.step-circle {
+    width: 3rem;
+    height: 3rem;
+    background:  #e8a88a;
+    color: white;
+    font-size: 1.25rem;
+    font-weight: bold;
+    border-radius: 999px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    margin-bottom: 1rem;
+}
+
+.step-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.step-text {
+    color:#444;
+
+}
+
+/* Form Styling */
+.form-title {
+    text-align: center;
+    font-size: 1.75rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.form-subtitle {
+    text-align: center;
+    color: #555;
+    margin-bottom: 2rem;
+}
+
+.input-label {
+    font-size: 0.9rem;
+    color:black;
+}
+.input-field {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.5rem;
+    margin-top: 0.25rem;
+}
+
+.input-field:focus {
+    border-color:#fee2e2;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(13, 148, 136, 0.3);
+}
+.logo-container {
+    display: flex;
+    align-items: baseline;
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.2s ease;
+    padding: 4px; 
+    border-radius: 6px;
+    transition: all 0.3s;
+}
+
+.logo-container:hover {
+    transform: scale(1.02);
+}
+
+/* --- Logo: The Icon (Foot 'S') --- */
+.logo-mark {
+    position: relative;
+    margin-right: 2px;
+}
+
+.letter-s {
+    font-size: 40px;
+    font-weight: 500;
+    line-height: 2;
+    background: linear-gradient(180deg, var(--color-primary) 30%, var(--color-secondary) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transform: scaleY(0.95);
+}
+
+/* Toes */
+.toes {
+ position: absolute;
+ top: 2px;
+left: 8px;
+ display: flex;
+ gap: 4px;
+ transform: rotate(-15deg);
+
+}
+
+.toe {
+    background-color: var(--color-primary);
+    border-radius: 50%;
+    opacity: 0.9;
+    transition: transform 0.3s ease;
+}
+
+/* Sizing individual toes */
+.toe:nth-child(1) { width: 4px; height: 4px; margin-top: 8px;}
+.toe:nth-child(2) { width: 5px; height: 5px; margin-top: 4px;}
+.toe:nth-child(3) { width: 7px; height: 7px; margin-top: 1px;}
+.toe:nth-child(4) { width: 6px; height: 6px; margin-top: 3px;}
+/* --- Logo: The Text --- */
+.logo-text {
+    font-size: 35px; /* Reduced font size to better fit in header */
+    line-height: 2;
+}
+
+/* CORRECTED: Renamed from .text-hoe to .text-shoe */
+.text-shoe { 
+    font-weight: 500;
+    color: var(--color-text-bold);
+}
+
+.text-layers {
+    font-weight: 300;
+    color: var(--color-text-light);
+    letter-spacing: -1px;
+}
+
+/* Animation Class */
+.wiggle {
+    animation: wiggleAnimation 0.5s ease-in-out;
+}
+
+@keyframes wiggleAnimation {
+    0% { transform: translateY(0) rotate(-15deg); }
+    25% { transform: translateY(-5px) rotate(-15deg); }
+    50% { transform: translateY(0) rotate(-15deg); }
+    75% { transform: translateY(-2px) rotate(-15deg); }
+    100% { transform: translateY(0) rotate(-15deg); }
+}
+
+@keyframes wiggleAnimation {
+    0% { transform: translateY(0) rotate(-15deg); }
+    25% { transform: translateY(-5px) rotate(-15deg); }
+    50% { transform: translateY(0) rotate(-15deg); }
+    75% { transform: translateY(-2px) rotate(-15deg); }
+    100% { transform: translateY(0) rotate(-15deg); }
+}
+
+/* Error & Success Boxes */
+.error-box {
+    background: #fee2e2;
+    border: 1px solid #ef4444;
+    color: #b91c1c;
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    text-align: center;
+}
+
+.success-box {
+    background: #dcfce7;
+    border: 1px solid #fee2e2;
+    color: #fee2e2;
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    text-align: center;
+}
+
+/* Submit Button */
+.submit-btn {
+    width: 100%;
+    padding: 0.85rem;
+    background: #e8a88a;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 0.5rem;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: #555;
+        transform: scale(1.01);
+}
+/* Pushes footer to bottom if page content is short */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.footer {
+    margin-top: auto; /* This is the magic line that keeps it at the bottom */
+    background-color: #d97b56;
+    color: #ffffff;
+    padding: 30px 0;
+    font-family: 'Arial', sans-serif;
+    border-top: 3px solid #d97b56; /* Uses your button color for a top border */
+}
+
+.footer33 {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.footer44 {
+    font-size: 14px;
+    color: #cccccc;
+    letter-spacing: 0.8px;
+    margin: 0;
+}
+
+/* Makes your brand name stand out */
+.footer44 #year, 
+.footer44 {
+    font-weight: 400;
+}
+
+/* Highlighting your brand name in the footer */
+.footer44::after {
+    content: " ✨"; /* Adds a small flair */
+}

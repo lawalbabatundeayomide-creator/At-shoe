@@ -1,0 +1,351 @@
+/* ===============================
+   ROOT VARIABLES (Consolidated)
+================================= */
+/* ===============================
+   ROOT VARIABLES (Consolidated)
+================================= */
+:root {
+    --color-primary: #d97b56; /* Terra-cotta Orange */
+    --color-secondary: #e8a88a; /* Soft Peach */
+    --color-text-bold: var(--color-primary);
+    --color-text-light: var(--color-secondary);
+    --bg-color: #fdfdfd;
+}
+
+/* ===============================
+   GLOBAL RESET
+================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* Use 'Inter' font from HTML file (Tailwind) as primary, fallback to sans-serif */
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    /* Set core body properties once, allowing Tailwind classes to handle specifics */
+    color: #1f2937; /* Dark Gray */
+    background-color: #ffffff; 
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===============================
+   HEADER
+================================= */
+header {
+    background: #ffffff;
+    /* Tailwind 'shadow-md' is used in HTML, this adds to it */
+    border-bottom: 1px solid #ddd; 
+}
+
+/* Assuming this class is applied to the inner div of the header */
+/* The HTML structure already uses Tailwind classes: 
+   class="max-w-7xl mx-auto py-4 px-4 sm:px-6 lg:px-8 flex justify-between items-center" 
+   which is why we don't need a .header-container in this specific example, 
+   but keeping this for conceptual clarity.
+*/
+.header-container {
+    max-width: 0px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    /* Using the padding from the original consolidated code */
+    padding: 12px 20px; 
+}
+
+
+/* ===============================
+   LOGO STYLING FIX (MOVED TO THE LEFT)
+================================= */
+.logo-container {
+    display: flex;
+    align-items: baseline;
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.2s ease;
+    padding: 4px; 
+    border-radius: 6px;
+    transition: all 0.3s;
+}
+
+.logo-container:hover {
+    transform: scale(1.02);
+}
+
+/* --- Logo: The Icon (Foot 'S') --- */
+.logo-mark {
+    position: relative;
+    margin-right: 2px;
+}
+
+.letter-s {
+    font-size: 40px;
+    font-weight: 500;
+    line-height: 2;
+    background: linear-gradient(180deg, var(--color-primary) 30%, var(--color-secondary) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transform: scaleY(0.95);
+}
+
+/* Toes */
+.toes {
+ position: absolute;
+ top: 2px;
+left: 8px;
+ display: flex;
+ gap: 4px;
+ transform: rotate(-15deg);
+
+}
+
+.toe {
+    background-color: var(--color-primary);
+    border-radius: 50%;
+    opacity: 0.9;
+    transition: transform 0.3s ease;
+}
+
+/* Sizing individual toes */
+.toe:nth-child(1) { width: 4px; height: 4px; margin-top: 8px;}
+.toe:nth-child(2) { width: 5px; height: 5px; margin-top: 4px;}
+.toe:nth-child(3) { width: 7px; height: 7px; margin-top: 1px;}
+.toe:nth-child(4) { width: 6px; height: 6px; margin-top: 3px;}
+/* --- Logo: The Text --- */
+.logo-text {
+    font-size: 35px; /* Reduced font size to better fit in header */
+    line-height: 2;
+}
+
+/* CORRECTED: Renamed from .text-hoe to .text-shoe */
+.text-shoe { 
+    font-weight: 500;
+    color: var(--color-text-bold);
+}
+
+.text-layers {
+    font-weight: 300;
+    color: var(--color-text-light);
+    letter-spacing: -1px;
+}
+
+/* Animation Class */
+.wiggle {
+    animation: wiggleAnimation 0.5s ease-in-out;
+}
+
+@keyframes wiggleAnimation {
+    0% { transform: translateY(0) rotate(-15deg); }
+    25% { transform: translateY(-5px) rotate(-15deg); }
+    50% { transform: translateY(0) rotate(-15deg); }
+    75% { transform: translateY(-2px) rotate(-15deg); }
+    100% { transform: translateY(0) rotate(-15deg); }
+}
+
+/* ===============================
+   NAVIGATION FIX (MOVED TO THE RIGHT)
+================================= */
+nav {
+    /* FIX: Ensure navigation is on the right. Set to a higher order value (e.g., 2) */
+    order: 2;
+}
+
+/* Additional Nav Styles from your original code (assuming you don't use <ul> in HTML anymore) */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--color-text-bold);
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: var(--color-primary);
+}
+
+/* ===============================
+   MAIN CONTENT
+================================= */
+main {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* ===============================
+   FOOTER
+================================= */
+footer {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px; /* This is overridden by the flex column layout in the body, but kept for standalone context */
+}
+
+/* ===============================
+   RESPONSIVE
+================================= */
+@media (max-width: 768px) {
+    /* This overrides the flex container settings when small */
+    .header-container {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    /* On mobile, revert to default order for better stacking (Logo on top) */
+    .logo-container { order: 1; }
+    nav { order: 2; }
+
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+/* --- FAQ Section Styling --- */
+
+.faq-title {
+    font-size: 1.5rem; 
+    font-weight: 700; 
+    margin-top: 2.5rem; 
+    margin-bottom: 1rem; 
+    padding-left: 0.5rem; 
+    border-left: 4px solid #4f46e5; 
+    color: #1f2937;
+    transition: all 0.3s ease;
+}
+
+.faq-item {
+    border: 1px solid #e5e7eb;
+    border-radius: 0.5rem;
+    margin-bottom: 0.5rem; 
+    overflow: hidden;
+    transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.faq-item:hover {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+    border-color: #4f46e550;
+}
+
+.faq-question {
+    width: 100%;
+    padding: 1rem 1.5rem;
+    text-align: left;
+    background-color: #ffffff;
+    font-weight: 600; 
+    color: #1f2937;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    -webkit-appearance: none;
+    appearance: none;
+    border: none;
+}
+
+.faq-question:hover {
+    background-color: #f9fafb;
+}
+
+.faq-question.active {
+    background-color: #f3f4f6;
+    color: #4f46e5;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.faq-answer {
+    padding: 0 1.5rem;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease-in-out, padding 0.4s ease-in-out;
+    background-color: #f9fafb;
+}
+
+.faq-answer.active {
+    padding: 1rem 1.5rem 1.5rem 1.5rem;
+}
+
+.faq-answer p {
+    color: #4b5563;
+    line-height: 1.6;
+}
+
+.arrow-icon {
+    transition: transform 0.3s ease;
+    min-width: 20px; 
+    min-height: 20px;
+    color: #9ca3af;
+}
+
+.faq-question.active .arrow-icon {
+    transform: rotate(180deg);
+    color: #4f46e5; 
+}
+
+/* --- Contact Box Styling --- */
+
+.contact-box {
+    text-align: center;
+    padding: 2rem;
+    border-radius: 0.75rem; 
+    background-color: #ffffff;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -4px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-top: 5px solid transparent;
+}
+
+.contact-box:nth-child(1) { border-top-color: #4f46e5; }
+.contact-box:nth-child(2) { border-top-color: #10b981; }
+.contact-box:nth-child(3) { border-top-color: #f59e0b; }
+
+.contact-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+}
+
+.contact-box h3 {
+    margin-bottom: 0.5rem;
+    color: #1f2937;
+}
+
+/* Custom Button Styles */
+.btn-indigo, .btn-green {
+    display: inline-block;
+    padding: 0.6rem 1.5rem;
+    border-radius: 9999px; 
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.btn-indigo {
+    background-color: #4f46e5; 
+    color: white;
+}
+
+.btn-indigo:hover {
+    background-color: #4338ca; 
+    transform: scale(1.02);
+}
+
+.btn-green {
+    background-color: #10b981; 
+    color: white;
+}
+
+.btn-green:hover {
+    background-color: #059669; 
+    transform: scale(1.02);
+}

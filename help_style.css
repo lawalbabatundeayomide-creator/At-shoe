@@ -1,0 +1,142 @@
+/* Variables */
+:root {
+    --primary-color: #A0522D; /* Warm Brown (Shoe Color) */
+    --secondary-color: #fcfcfc;
+    --text-color: #333;
+    --border-color: #ddd;
+    --accordion-bg: #fff;
+    --hover-bg: #f8f8f8;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--secondary-color);
+}
+
+/* Header Styling */
+header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 10px;
+    font-size: 2.5em;
+}
+
+/* Main Layout */
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+section h2 {
+    color: var(--primary-color);
+    margin: 30px 0 20px 0;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 10px;
+}
+
+/* FAQ Item Styling (Accordion) */
+.faq-item {
+    margin-bottom: 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.faq-question {
+    display: block;
+    width: 100%;
+    padding: 15px 20px;
+    text-align: left;
+    background-color: var(--accordion-bg);
+    border: none;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    color: var(--text-color);
+    transition: background-color 0.2s;
+}
+
+.faq-question:hover {
+    background-color: var(--hover-bg);
+}
+
+/* Style for when the button is 'active' (answer is shown) */
+.faq-item.active .faq-question {
+    background-color: #f2f2f2;
+    color: var(--primary-color);
+}
+
+
+/* Answer Styling */
+.faq-answer {
+    padding: 0 20px;
+    background-color: white;
+    transition: all 0.3s ease-in-out;
+}
+
+.faq-answer p {
+    padding: 15px 0 15px 0;
+    margin: 0;
+}
+
+.hidden {
+    /* Used by JavaScript to hide and show the content */
+    display: none; 
+}
+
+/* Contact Prompt Section */
+.contact-prompt {
+    text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+    background-color: #fff0e6; /* Light, warm background */
+    border-radius: 8px;
+}
+
+.contact-button {
+    display: inline-block;
+    padding: 12px 25px;
+    margin-top: 15px;
+    background-color: var(--primary-color);
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.contact-button:hover {
+    background-color: #8c4627;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 1px solid #ddd;
+    background-color: var(--primary-color);
+    color: white;
+    font-size: 0.9em;
+}
+
+footer a {
+    color: white;
+    text-decoration: underline;
+}

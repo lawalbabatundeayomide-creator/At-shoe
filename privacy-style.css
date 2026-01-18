@@ -1,0 +1,100 @@
+/* Variables */
+:root {
+    --primary-color: #333; /* Dark Gray */
+    --secondary-color: #f7f7f7;
+    --accent-color: #A0522D; /* Shoe Collection Brand Color */
+    --font-family: Arial, sans-serif; 
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-family);
+    line-height: 1.7;
+    color: var(--primary-color);
+    background-color: white;
+}
+
+/* Header Styling */
+header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 5px;
+    font-size: 2.2em;
+}
+
+/* Main Layout */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+section {
+    padding: 20px 0;
+    border-bottom: 1px dashed #ccc;
+    margin-bottom: 25px;
+}
+
+section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+h2 {
+    color: var(--accent-color);
+    font-size: 1.6em;
+    margin-bottom: 15px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+/* List Styling */
+ul, ol {
+    margin: 15px 0 15px 25px;
+    line-height: 1.6;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+li strong {
+    color: var(--primary-color);
+}
+
+/* Links */
+a {
+    color: var(--accent-color);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 1px solid #ddd;
+    background-color: var(--secondary-color);
+    font-size: 0.9em;
+}
+
+footer a {
+    color: var(--primary-color);
+    text-decoration: none;
+}

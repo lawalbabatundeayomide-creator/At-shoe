@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support Center | Ay Shoe Collection</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="support_style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body class="min-h-screen flex flex-col">
+
+    <header class="bg-white shadow-md sticky top-0 z-10"> <div class="max-w-7xl mx-auto py-4 px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+          <div class="logo-container" id="shoeLogo">
+            <div class="logo-mark">
+                <div class="toes">
+                    <span class="toe"></span>
+                    <span class="toe"></span>
+                    <span class="toe"></span>
+                    <span class="toe"></span>
+                </div>
+                <div class="letter-s">👣</div>
+            </div>
+            
+            <div class="logo-text">
+                <span class="text-shoe">AY'Shoe</span><span class="text-layers">Collection</span>
+            </div>
+        </div>
+
+            <nav class="space-x-4">
+                <a href="#" class="text-gray-600 hover:text-indigo-600 font-medium transition">Shop</a>
+                <a href="#" class="text-indigo-600 font-semibold transition">Support Center</a>
+                <a href="#contact" class="text-white bg-indigo-600 hover:bg-indigo-700 py-2 px-4 rounded-full font-semibold transition">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="background">
+        <div class="max-w-4xl mx-auto text-center px-4">
+            <h1 class="text-4xl sm:text-5xl font-extrabold text-white mb-4">
+                How Can We <span class="text-emerald-300">Help?</span>
+            </h1>
+            <p class="text-xl font-light text-indigo-200 mb-8">
+                Find answers to common questions about orders, shipping, returns, and product care.
+            </p>
+
+            <div class="relative max-w-xl mx-auto">
+                <input id="supportSearch" type="text" placeholder="Search for 'tracking' or 'return policy'"
+                       class="w-full py-3 pl-12 pr-4 text-gray-800 rounded-lg shadow-lg focus:ring-4 focus:ring-emerald-400/50 transition"
+                       > <div class="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400">
+                    🔍
+                </div>
+            </div>
+
+            <div id="searchOutput" class="mt-4 text-sm font-medium text-emerald-100 hidden"></div>
+        </div>
+    </section>
+
+    <section class="py-16 sm:py-20">
+        <div class="max-w-5xl mx-auto px-4">
+            <h2 class="text-3xl font-extrabold text-center mb-12">Frequently Asked Questions</h2>
+
+            <div id="faqContainer">
+
+                <h3 class="faq-title">Ordering & Payment</h3>
+
+                <div class="faq-item">
+                    <button class="faq-question"><span>How do I track my order?</span><div class="arrow-icon w-5 h-5"></div></button>
+                    <div class="faq-answer">
+                        <p>Once your order ships, you will receive an email containing your tracking number, typically within 1-2 business days.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question"><span>What payment methods do you accept?</span><div class="arrow-icon w-5 h-5"></div></button>
+                    <div class="faq-answer">
+                        <p>We accept Visa, Mastercard, American Express, PayPal, Apple Pay, and Google Pay. All transactions are secured.</p>
+                    </div>
+                </div>
+
+                <h3 class="faq-title">Returns & Exchanges</h3>
+
+                <div class="faq-item">
+                    <button class="faq-question"><span>What is your return policy?</span><div class="arrow-icon w-5 h-5"></div></button>
+                    <div class="faq-answer">
+                        <p>Returns are accepted within 30 days of delivery on unworn, unwashed items in their original packaging. Please initiate a return via our online portal.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question"><span>Can I exchange a shoe size?</span><div class="arrow-icon w-5 h-5"></div></button>
+                    <div class="faq-answer">
+                        <p>Yes, exchanges for a different size are free and subject to stock availability. If the size is unavailable, we will process a refund.</p>
+                    </div>
+                </div>
+
+                <h3 class="faq-title">Product Care & Sizing</h3>
+
+                <div class="faq-item">
+                    <button class="faq-question"><span>How do I clean my sneakers?</span><div class="arrow-icon w-5 h-5"></div></button>
+                    <div class="faq-answer">
+                        <p>Wipe gently with a cloth using mild soap and water. Avoid submerging in water or using harsh chemicals. **Do not machine wash or tumble dry**.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question"><span>Do you have a sizing chart?</span><div class="arrow-icon w-5 h-5"></div></button>
+                    <div class="faq-answer">
+                        <p>Yes, you can find our detailed sizing chart on every product page. We recommend measuring your foot for the most accurate fit.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div id="noResults" class="hidden text-center bg-yellow-100 p-4 mt-8 rounded-lg border-l-4 border-yellow-500">
+                <p class="font-bold">No Results Found</p>
+                <p>Please try another keyword or contact our team directly.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-16 sm:py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4">
+
+            <h2 class="text-3xl font-extrabold text-center mb-12">Can't Find Your Answer? Talk to Us!</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <div class="contact-box">
+                    <h3 class="text-xl font-bold">Live Chat</h3>
+                    <p class="text-gray-600 mb-4">Immediate support (Mon–Fri, 9am-5pm WAT).</p>
+                    <button onclick="alertMessage('Live Chat is available on the homepage widget.')" class="btn-indigo">Start Chat</button>
+                </div>
+
+                <div class="contact-box">
+                    <h3 class="text-xl font-bold">Email Support</h3>
+                    <p class="text-gray-600 mb-4">Replies in 1 business day.</p>
+                    <a href="mailto:support@ayshoes.com" class="btn-green">Send Email</a>
+                </div>
+
+                <div class="contact-box">
+                    <h3 class="text-xl font-bold">Phone Support</h3>
+                    <p class="text-gray-900 text-2xl font-bold">(903) 574 9331
+            
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer_face">
+        &copy; 2025 Ay Shoe Collection |
+        <a href="#" class="footer_face">Terms</a> |
+        <a href="#" class="footer_face">Privacy</a>
+    </footer>
+
+    <script src="support_script.js"></script>
+
+</body>
+</html>

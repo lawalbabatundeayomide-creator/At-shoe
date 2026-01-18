@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ad Choices - AY Shoe Collection</title>
+    <link rel="stylesheet" href="ad-choices-style.css">
+</head>
+<body>
+    <header>
+        <h1>📣 Your Ad Choices</h1>
+        <p>Control how we use your information to show you personalized ads.</p>
+    </header>
+
+    <main class="container">
+        
+        <section class="info-section">
+            <h2>Understanding Targeted Ads</h2>
+            <p>We work with advertising partners to show you relevant promotions and shoe recommendations across the internet. These partners use information about your activity on our site (like shoes you viewed) to tailor ads to your interests. This is called **targeted advertising**.</p>
+            <p>You can use the options below to control whether your data is used for this purpose.</p>
+        </section>
+
+        ---
+
+        <section class="choice-section" id="interest-based">
+            <h2>Opt-Out of Interest-Based Advertising</h2>
+            <div class="choice-description">
+                <p>By opting out, you will no longer receive personalized ads based on your activity on the AY Shoe Collection website across other sites and services. **Note:** You will still see ads, but they will be less relevant to you.</p>
+            </div>
+            <div class="choice-toggle">
+                <label for="opt-out-ad">Disable Interest-Based Advertising</label>
+                <input type="checkbox" id="opt-out-ad" checked> 
+            </div>
+        </section>
+
+        <section class="choice-section" id="third-party">
+            <h2>Third-Party Platform Opt-Outs</h2>
+            <div class="choice-description">
+                <p>You may also adjust your advertising preferences directly on the major third-party platforms we use:</p>
+            </div>
+            <ul class="external-links">
+                <li><a href="https://adssettings.google.com/" target="_blank">Google Ad Settings</a> (For Google Search, YouTube, and Display Network)</li>
+                <li><a href="https://www.facebook.com/ads/preferences/" target="_blank">Facebook Ad Preferences</a> (For Facebook and Instagram)</li>
+            </ul>
+        </section>
+
+        ---
+        
+        <section class="submit-area">
+            <p class="status-message" id="status-message">Current ad settings loaded.</p>
+            <button id="save-ad-preferences" class="cta-button">Save Ad Preferences</button>
+            <p class="note">These changes are applied to this specific device/browser. For broader control, use the third-party links above.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p><a href="privachy_index.html">Privacy Policy</a> 
+    </footer>
+
+    <script src="ad-choices-script.js"></script>
+</body>
+</html>

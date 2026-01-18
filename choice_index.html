@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Privacy Choices - AY Shoe Collection</title>
+    <link rel="stylesheet" href="choices-style.css">
+</head>
+<body>
+    <header>
+        <h1>⚙️ Your Privacy Choices</h1>
+        <p>Manage how your personal information is used by AY Shoe Collection.</p>
+    </header>
+
+    <main class="container">
+        
+        <p class="intro-text">
+            We are committed to respecting your control over your data. Please use the options below to update your preferences.
+        </p>
+
+        <section class="choice-section" id="data-selling">
+            <h2>Opt-Out of Data Sharing/Selling</h2>
+            <div class="choice-description">
+                <p>We respect your right to opt-out. By disabling this setting, we will not sell or share your personal information with third parties for cross-context behavioral advertising purposes (as defined by privacy laws like CCPA/CPRA).</p>
+            </div>
+            <div class="choice-toggle">
+                <label for="opt-out-sale">Opt-Out of Selling/Sharing Data</label>
+                <input type="checkbox" id="opt-out-sale" checked> 
+            </div>
+        </section>
+
+        <section class="choice-section" id="marketing">
+            <h2>Marketing Communications</h2>
+            <div class="choice-description">
+                <p>Control the types of promotional emails you receive from us about new collections, sales, and special offers.</p>
+            </div>
+            <div class="choice-toggle">
+                <label for="marketing-email">Receive Promotional Emails</label>
+                <input type="checkbox" id="marketing-email" checked>
+            </div>
+        </section>
+
+        <section class="choice-section" id="analytics">
+            <h2>Website Analytics & Customization</h2>
+            <div class="choice-description">
+                <p>Allow us to use cookies and tracking technologies to analyze site performance and customize your shopping experience. Disabling this may affect site functionality.</p>
+            </div>
+            <div class="choice-toggle">
+                <label for="analytics-tracking">Enable Personalized Analytics</label>
+                <input type="checkbox" id="analytics-tracking" checked>
+            </div>
+        </section>
+
+        <div class="submit-area">
+            <p class="status-message" id="status-message">Preferences are currently loaded.</p>
+            <button id="save-preferences" class="cta-button">Save Preferences</button>
+            <p class="note">Changes may take up to 48 hours to fully process in all systems.</p>
+        </div>
+
+    </main>
+
+    <footer>
+        <p><a href="privachy_index.html">View Full Privacy Policy</a> | <a href="contact.html">Data Request Form</a></p>
+    </footer>
+
+    <script src="choices-script.js"></script>
+</body>
+</html>
